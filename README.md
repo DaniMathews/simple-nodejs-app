@@ -16,6 +16,10 @@ Go over the exercises:
 
 - JavaScript
 
+## Health check
+
+Send a `GET` request to `/health` to check that the application is running. It returns HTTP 200 with the JSON body `{"status":"healthy"}`.
+
 ## 💻 IDE
 
 - Visual Studio Code
