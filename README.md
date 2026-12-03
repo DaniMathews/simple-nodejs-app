@@ -1,5 +1,13 @@
 # GitHub Copilot Chat in GitHub.com
 
+## Health check
+
+The application exposes `GET /health`, which returns HTTP 200 and JSON:
+
+```json
+{"status":"healthy"}
+```
+
 This repository includes a Copilot training exercise intended to give you practical experience using the tool. We will go over the features of GitHub Copilot Chat in GitHub.com, including PRs, issues, summaries, and more.
 
 ## 🎯 Goal
