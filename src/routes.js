@@ -6,6 +6,10 @@ import { createOrgTeam } from './services/createOrgTeam.js';
 
 const router = express.Router();
 
+router.get('/health', (req, res) => {
+    res.json({ status: 'healthy' });
+});
+
 router.get('/', (req, res) => {
     res.render('index');
 });

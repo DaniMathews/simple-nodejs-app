@@ -34,3 +34,11 @@ test('GET / continues to render the homepage', async () => {
     assert.match(response.headers.get('content-type'), /^text\/html(?:;|$)/);
     assert.match(await response.text(), /Add a Collaborator/);
 });
+
+test('GET /health returns a healthy JSON response', async () => {
+    const response = await fetch(`${baseUrl}/health`);
+
+    assert.equal(response.status, 200);
+    assert.match(response.headers.get('content-type'), /^application\/json(?:;|$)/);
+    assert.deepEqual(await response.json(), { status: 'healthy' });
+});
